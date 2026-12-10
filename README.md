@@ -1,8 +1,11 @@
 # tailr CLI — releases
 
-Binaries for `tailr`, the command-line tool from [Tailr](https://tailr.uk): turn a
-CSV of job links into a folder of tailored, one-page résumé PDFs, up to 50 in one
-run, in the design you saved on tailr.uk. Requires a Tailr **Pro** plan.
+Binaries for `tailr`, the command-line tool from [Tailr](https://tailr.uk). It
+turns a spreadsheet, CSV or JSON file of job links into a folder of tailored,
+one-page résumé PDFs, up to 50 in one run, in the design you saved on tailr.uk.
+It also makes one résumé or a cover letter for a single job, from a link or the
+job description. In a terminal, `tailr` opens a full-screen app; every command
+also works in scripts. Requires a Tailr **Pro** plan.
 
 This repository holds release binaries only (no source).
 
